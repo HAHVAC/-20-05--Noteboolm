@@ -1,0 +1,13 @@
+# Python virtualenv
+Lib/
+Include/
+Scripts/
+pyvenv.cfg
+
+# Claude Code internal
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

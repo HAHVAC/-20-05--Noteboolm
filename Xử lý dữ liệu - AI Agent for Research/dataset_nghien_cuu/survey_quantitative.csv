@@ -1,0 +1,151 @@
+﻿ma_so,gioi_tinh,tuoi,phong_ban,vi_tri,tham_nien_nam,hl_luong,hl_moi_truong,hl_lanh_dao,hl_thang_tien,hl_dong_nghiep,hl_cong_viec,hl_phuc_loi,hl_can_bang,hl_chung,y_dinh_o_lai
+NV001,Nam,49,Kinh doanh,Trưởng nhóm,5.4,3,4,4,3,4,5,3,3,3,3
+NV002,Nữ,27,Kế toán,Chuyên viên,3.7,4,3,4,3,4,3,4,3,3,3
+NV003,Nữ,25,Kế toán,Chuyên viên,3.1,3,4,4,2,4,4,4,5,3,3
+NV004,Nữ,31,Nhân sự,Quản lý,7.1,3,5,4,3,4,3,5,4,4,4
+NV005,Nam,54,Sản xuất,Nhân viên,0.9,3,3,3,3,4,4,4,2,3,3
+NV006,Nam,27,IT,Chuyên viên,4.8,4,5,3,5,4,4,3,2,4,4
+NV007,Nam,37,Kế toán,Nhân viên,1.2,3,3,3,4,4,2,3,3,2,2
+NV008,Nữ,41,Marketing,Chuyên viên,4.2,3,4,5,4,4,3,5,3,4,4
+NV009,Nữ,27,Sản xuất,Nhân viên,2.3,3,3,3,2,4,3,2,3,3,3
+NV010,Nữ,39,Marketing,Nhân viên,2.9,2,4,4,2,4,4,2,3,3,4
+NV011,Nam,29,Kế toán,Nhân viên,0.6,4,4,4,2,3,3,3,4,4,3
+NV012,Nữ,35,Kinh doanh,Chuyên viên,6.8,4,4,3,4,3,4,4,3,4,3
+NV013,Nữ,35,Kinh doanh,Chuyên viên,5.8,4,3,3,4,4,3,2,3,3,4
+NV014,Nam,33,IT,Chuyên viên,2.5,3,5,4,4,4,4,4,4,4,4
+NV015,Nam,24,Sản xuất,Quản lý,16.5,4,3,4,2,3,4,4,2,3,3
+NV016,Nam,45,Sản xuất,Nhân viên,3.7,3,3,3,2,4,2,4,3,3,3
+NV017,Nam,28,Kế toán,Nhân viên,0.7,5,4,2,2,3,3,4,3,3,3
+NV018,Nữ,26,Kinh doanh,Trưởng nhóm,6.2,3,3,3,3,3,4,3,4,3,3
+NV019,Nam,23,Kinh doanh,Nhân viên,3.3,3,4,3,4,5,3,4,2,3,4
+NV020,Nam,34,Marketing,Quản lý,15.0,4,5,4,3,4,4,4,2,4,3
+NV021,Nữ,37,Kế toán,Nhân viên,1.1,4,4,4,2,4,4,4,4,4,4
+NV022,Nam,22,Sản xuất,Quản lý,8.5,3,2,4,3,4,2,2,3,3,3
+NV023,Nam,32,Sản xuất,Nhân viên,1.8,3,3,4,2,4,3,3,2,3,3
+NV024,Nam,27,Marketing,Trưởng nhóm,7.9,5,3,4,3,5,4,4,2,4,4
+NV025,Nam,36,IT,Chuyên viên,5.7,4,5,3,5,5,4,4,4,5,4
+NV026,Nữ,26,Sản xuất,Quản lý,10.4,3,3,3,2,3,3,3,3,3,3
+NV027,Nam,37,Nhân sự,Nhân viên,2.1,4,4,4,4,4,4,4,4,4,5
+NV028,Nam,29,Nhân sự,Chuyên viên,6.5,3,4,3,3,4,4,5,3,3,3
+NV029,Nữ,51,Kế toán,Quản lý,6.4,4,4,4,2,4,4,3,3,4,4
+NV030,Nam,25,Kinh doanh,Chuyên viên,3.5,4,5,3,3,3,3,3,4,3,3
+NV031,Nữ,29,Marketing,Chuyên viên,6.3,4,5,5,3,4,5,4,4,4,4
+NV032,Nam,25,Sản xuất,Chuyên viên,7.4,4,4,4,3,4,4,4,3,4,3
+NV033,Nam,50,Kinh doanh,Chuyên viên,5.1,4,3,4,3,4,4,3,3,3,3
+NV034,Nữ,48,Kinh doanh,Chuyên viên,5.2,4,5,3,4,4,4,3,3,4,4
+NV035,Nữ,27,Kinh doanh,Chuyên viên,2.6,3,4,4,3,4,3,4,2,3,3
+NV036,Nữ,36,Kinh doanh,Quản lý,11.4,5,3,3,5,3,2,4,2,3,3
+NV037,Nam,44,IT,Nhân viên,2.4,4,4,3,4,4,4,5,3,3,3
+NV038,Nam,33,Sản xuất,Nhân viên,1.3,3,3,3,3,3,4,3,3,3,3
+NV039,Nữ,32,Kế toán,Quản lý,9.2,4,4,4,4,4,4,4,4,4,5
+NV040,Nam,27,Kinh doanh,Trưởng nhóm,7.0,4,3,4,3,4,3,3,2,3,2
+NV041,Nam,24,Kế toán,Chuyên viên,2.1,3,4,4,3,3,3,4,3,4,4
+NV042,Nam,49,Kế toán,Chuyên viên,3.9,4,4,4,2,4,3,3,3,4,4
+NV043,Nam,49,Kinh doanh,Nhân viên,1.2,3,4,4,4,4,3,3,3,4,4
+NV044,Nữ,35,Kế toán,Nhân viên,1.6,4,3,4,3,5,3,5,4,4,3
+NV045,Nam,29,Marketing,Chuyên viên,2.7,3,4,4,3,4,5,4,3,4,4
+NV046,Nữ,29,Nhân sự,Chuyên viên,7.3,4,3,4,2,4,4,3,4,3,2
+NV047,Nam,39,Nhân sự,Chuyên viên,5.6,4,5,5,3,5,4,4,4,4,3
+NV048,Nữ,49,Kinh doanh,Nhân viên,2.9,4,4,3,4,4,4,3,2,4,4
+NV049,Nữ,48,Marketing,Quản lý,15.5,5,4,4,2,4,3,4,2,3,4
+NV050,Nam,42,Nhân sự,Quản lý,12.0,4,4,4,4,4,3,4,3,3,3
+NV051,Nữ,36,Kế toán,Chuyên viên,2.5,5,4,3,3,4,4,4,4,4,4
+NV052,Nữ,24,IT,Chuyên viên,5.2,4,4,4,4,4,4,4,3,4,3
+NV053,Nữ,26,Sản xuất,Nhân viên,2.6,4,3,4,1,4,3,4,2,3,3
+NV054,Nữ,49,Kinh doanh,Trưởng nhóm,10.0,3,5,3,4,4,4,3,3,4,4
+NV055,Nữ,34,Kinh doanh,Chuyên viên,4.6,4,4,4,4,4,3,4,2,4,3
+NV056,Nữ,22,Nhân sự,Nhân viên,0.9,3,4,4,4,5,4,3,4,4,3
+NV057,Nam,25,Kinh doanh,Quản lý,9.4,4,4,4,5,4,3,3,3,3,2
+NV058,Nam,36,Nhân sự,Trưởng nhóm,6.9,5,3,3,2,4,3,5,4,3,4
+NV059,Nam,22,IT,Quản lý,13.8,5,4,3,5,3,3,5,5,4,5
+NV060,Nam,26,Nhân sự,Trưởng nhóm,8.6,4,4,4,3,4,4,3,3,3,3
+NV061,Nam,33,Marketing,Chuyên viên,4.1,3,3,4,4,4,3,3,4,3,3
+NV062,Nam,38,Nhân sự,Chuyên viên,7.9,4,3,4,2,4,4,3,4,4,4
+NV063,Nữ,36,Kế toán,Quản lý,13.3,4,4,4,3,4,4,4,3,4,3
+NV064,Nam,27,Kế toán,Trưởng nhóm,5.9,3,5,3,3,3,4,4,4,3,3
+NV065,Nam,38,IT,Nhân viên,0.9,3,5,3,4,4,4,4,3,4,4
+NV066,Nữ,27,Marketing,Nhân viên,1.0,4,5,3,3,4,5,3,4,4,4
+NV067,Nam,28,IT,Chuyên viên,3.5,4,5,3,4,4,3,3,3,4,3
+NV068,Nữ,40,IT,Trưởng nhóm,5.3,4,3,4,4,3,4,5,3,4,4
+NV069,Nam,36,Kinh doanh,Quản lý,8.2,3,3,4,4,4,3,3,2,3,3
+NV070,Nữ,46,Kinh doanh,Nhân viên,1.5,3,4,4,4,3,3,4,3,4,4
+NV071,Nữ,36,Kinh doanh,Chuyên viên,3.0,3,3,3,3,4,4,3,2,3,3
+NV072,Nam,33,Kinh doanh,Nhân viên,3.6,3,2,4,5,4,4,3,3,4,3
+NV073,Nam,24,Kinh doanh,Quản lý,7.0,4,4,3,4,4,3,4,2,4,3
+NV074,Nữ,29,Sản xuất,Trưởng nhóm,8.2,4,3,3,3,4,3,3,2,3,3
+NV075,Nữ,27,Kinh doanh,Trưởng nhóm,7.3,3,3,4,4,4,4,3,2,3,3
+NV076,Nữ,27,Marketing,Chuyên viên,7.9,3,4,5,4,4,5,4,3,4,3
+NV077,Nữ,53,Sản xuất,Nhân viên,0.9,3,3,3,3,4,4,3,2,2,3
+NV078,Nam,30,Kinh doanh,Nhân viên,1.9,2,3,3,2,4,4,3,1,3,3
+NV079,Nam,49,Sản xuất,Nhân viên,3.9,2,3,3,3,4,3,4,3,3,2
+NV080,Nam,35,Marketing,Trưởng nhóm,10.9,4,3,4,4,3,3,5,3,3,4
+NV081,Nữ,43,Kinh doanh,Trưởng nhóm,10.5,3,5,4,3,5,3,4,3,4,5
+NV082,Nữ,32,Sản xuất,Quản lý,9.1,3,3,4,3,4,3,3,3,3,2
+NV083,Nam,34,Nhân sự,Quản lý,8.1,4,4,3,4,5,4,4,3,4,4
+NV084,Nam,32,IT,Chuyên viên,6.0,4,4,4,4,4,5,3,4,4,4
+NV085,Nam,26,Sản xuất,Trưởng nhóm,11.4,4,3,4,3,3,3,3,1,4,3
+NV086,Nam,39,Sản xuất,Quản lý,12.7,3,3,4,3,4,3,3,3,3,4
+NV087,Nữ,28,Marketing,Trưởng nhóm,8.6,4,4,4,4,4,3,4,3,4,4
+NV088,Nữ,22,Kinh doanh,Nhân viên,1.5,4,4,4,5,4,5,3,2,4,4
+NV089,Nữ,36,Sản xuất,Chuyên viên,6.6,4,3,3,2,4,3,3,3,4,4
+NV090,Nam,26,Sản xuất,Nhân viên,1.2,2,3,4,2,4,3,2,3,3,3
+NV091,Nam,51,IT,Quản lý,9.9,4,4,4,4,5,4,4,4,4,2
+NV092,Nữ,52,Kế toán,Chuyên viên,4.6,3,4,3,4,3,3,5,5,4,5
+NV093,Nữ,50,Marketing,Nhân viên,2.3,4,4,4,3,4,4,3,3,4,4
+NV094,Nữ,29,Sản xuất,Chuyên viên,3.5,3,4,3,3,3,2,3,3,3,3
+NV095,Nữ,22,Marketing,Chuyên viên,2.7,3,5,4,4,4,3,3,4,4,5
+NV096,Nam,51,IT,Chuyên viên,5.7,4,3,4,3,4,4,4,2,4,3
+NV097,Nữ,30,IT,Nhân viên,1.5,3,2,4,5,5,4,3,4,3,3
+NV098,Nam,53,Kế toán,Chuyên viên,5.5,4,4,3,3,3,3,4,4,4,3
+NV099,Nam,53,Sản xuất,Chuyên viên,2.9,4,3,3,2,3,4,3,2,3,3
+NV100,Nam,46,Sản xuất,Trưởng nhóm,7.8,2,3,4,2,4,2,3,3,2,3
+NV101,Nam,28,Kinh doanh,Chuyên viên,5.2,3,3,4,4,3,3,3,3,3,3
+NV102,Nữ,29,IT,Trưởng nhóm,4.4,4,4,3,2,4,5,2,3,4,4
+NV103,Nam,46,Kế toán,Chuyên viên,4.0,4,3,3,4,3,3,3,3,3,4
+NV104,Nam,28,Sản xuất,Chuyên viên,2.8,3,3,3,2,4,3,3,5,3,3
+NV105,Nữ,26,Marketing,Trưởng nhóm,4.5,3,4,4,3,4,3,5,4,4,4
+NV106,Nam,33,IT,Chuyên viên,7.9,4,5,4,3,4,5,4,3,4,4
+NV107,Nam,51,Marketing,Nhân viên,1.6,5,3,4,4,4,4,3,3,4,4
+NV108,Nữ,38,Kinh doanh,Nhân viên,3.3,4,5,4,4,4,3,3,3,4,4
+NV109,Nam,33,IT,Trưởng nhóm,6.0,3,5,5,4,3,4,5,3,4,3
+NV110,Nam,24,Kinh doanh,Chuyên viên,6.1,4,4,3,3,4,3,4,3,4,4
+NV111,Nam,35,Marketing,Trưởng nhóm,10.1,5,4,4,3,4,4,3,4,4,4
+NV112,Nam,54,IT,Nhân viên,2.6,4,4,4,3,4,3,4,4,4,3
+NV113,Nữ,25,IT,Nhân viên,2.2,4,4,4,4,4,5,4,3,4,5
+NV114,Nữ,32,Nhân sự,Nhân viên,1.9,3,3,4,3,3,4,3,3,4,4
+NV115,Nữ,48,Nhân sự,Chuyên viên,4.1,4,4,4,3,4,4,3,4,4,4
+NV116,Nữ,39,Kế toán,Chuyên viên,7.6,4,5,3,3,4,3,4,2,3,3
+NV117,Nữ,38,Marketing,Chuyên viên,7.0,4,5,4,3,4,5,3,3,4,4
+NV118,Nam,38,Marketing,Chuyên viên,7.8,4,4,2,4,4,3,4,4,3,4
+NV119,Nữ,29,Sản xuất,Quản lý,7.5,4,4,4,3,4,2,3,2,4,4
+NV120,Nữ,28,Sản xuất,Nhân viên,3.1,3,3,3,4,3,3,2,2,3,3
+NV121,Nữ,44,Sản xuất,Chuyên viên,7.6,3,3,2,3,3,4,3,2,3,2
+NV122,Nữ,44,Sản xuất,Trưởng nhóm,5.4,3,4,2,3,4,4,3,2,3,2
+NV123,Nam,47,Kinh doanh,Nhân viên,0.7,4,4,5,4,4,2,2,2,3,3
+NV124,Nam,50,Kế toán,Chuyên viên,6.4,3,4,3,3,4,4,4,3,3,2
+NV125,Nam,32,Kinh doanh,Trưởng nhóm,8.6,4,3,3,4,4,3,3,3,3,4
+NV126,Nam,32,Kế toán,Quản lý,16.1,4,4,4,3,4,3,4,4,3,3
+NV127,Nữ,43,Kế toán,Nhân viên,1.0,4,3,3,2,3,3,4,3,4,3
+NV128,Nữ,36,IT,Quản lý,15.5,5,4,4,5,3,5,5,3,5,4
+NV129,Nam,38,Marketing,Chuyên viên,3.2,4,4,4,4,4,3,4,2,4,4
+NV130,Nam,43,Kinh doanh,Nhân viên,1.1,3,3,3,3,4,4,4,4,3,3
+NV131,Nam,48,Kinh doanh,Chuyên viên,3.0,2,3,4,5,3,3,3,3,3,3
+NV132,Nam,29,Sản xuất,Quản lý,15.8,3,3,4,3,3,3,3,2,3,4
+NV133,Nam,29,Nhân sự,Chuyên viên,6.0,4,4,4,3,5,4,4,4,3,3
+NV134,Nam,24,Kinh doanh,Nhân viên,2.3,3,4,4,5,4,4,2,2,3,3
+NV135,Nữ,34,Kinh doanh,Chuyên viên,4.2,3,3,2,4,3,4,4,2,3,2
+NV136,Nam,23,Sản xuất,Nhân viên,3.6,4,4,2,3,3,3,5,2,3,3
+NV137,Nam,31,Kinh doanh,Nhân viên,1.9,4,4,4,3,4,3,3,3,4,3
+NV138,Nữ,33,Sản xuất,Nhân viên,3.4,4,3,2,3,3,3,3,3,2,4
+NV139,Nam,28,Sản xuất,Nhân viên,2.0,4,3,3,3,4,3,3,3,3,3
+NV140,Nữ,34,Kinh doanh,Nhân viên,1.8,3,4,4,2,4,4,3,3,4,4
+NV141,Nữ,23,Kinh doanh,Nhân viên,2.1,3,4,3,3,4,4,4,3,3,4
+NV142,Nam,23,IT,Chuyên viên,3.8,4,4,4,4,4,5,4,4,4,3
+NV143,Nam,44,Marketing,Nhân viên,3.1,3,3,3,3,4,4,2,3,3,3
+NV144,Nam,29,Marketing,Nhân viên,2.3,4,4,3,3,4,3,4,3,3,2
+NV145,Nam,25,Sản xuất,Trưởng nhóm,5.9,4,2,3,3,4,2,1,3,3,4
+NV146,Nam,32,IT,Chuyên viên,7.4,4,4,4,3,4,4,5,5,4,4
+NV147,Nữ,41,IT,Chuyên viên,4.3,4,3,3,3,4,4,3,4,4,3
+NV148,Nam,27,Sản xuất,Nhân viên,2.4,3,3,4,2,3,3,2,2,3,3
+NV149,Nam,35,Marketing,Nhân viên,3.7,4,4,4,3,4,4,4,3,3,3
+NV150,Nam,24,Kinh doanh,Nhân viên,2.7,4,4,4,4,4,4,3,3,4,4
